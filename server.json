@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "so.outstand/outstand",
+  "title": "Outstand",
+  "description": "Publish and schedule social media posts and read analytics across 12 networks through one API.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.outstand.so/mcp",
+  "repository": {
+    "url": "https://github.com/Outstand-so/outstand-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Outstand-so/outstand-mcp/main/assets/outstand-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.outstand.so/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token. OAuth-capable clients negotiate this automatically and can ignore this field. Other clients send `Bearer ost_...`, an Outstand API key created in the dashboard at https://www.outstand.so/app.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
