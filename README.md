@@ -16,6 +16,11 @@
   <a href="https://www.outstand.so/facts">Facts</a>
 </p>
 
+<p align="center">
+  <a href="https://claude.ai/directory/outstand"><img src="https://img.shields.io/badge/Claude-Connector_directory-D97757?logo=claude&logoColor=white" alt="Listed in the Claude connector directory"></a>
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ac40d7a438c8191b32cc7b1da54d105"><img src="https://img.shields.io/badge/ChatGPT-Plugins_directory-10A37F" alt="Listed in the ChatGPT Plugins directory"></a>
+</p>
+
 ---
 
 [Outstand](https://www.outstand.so) is a unified social media API. This is its official, hosted MCP server: connect it once and your AI agent can post, schedule, reply, read analytics and handle direct messages on every network Outstand supports, without a separate integration per platform.
@@ -41,11 +46,11 @@ Add `https://mcp.outstand.so/mcp` as a remote MCP server. Your client opens Outs
 
 ### Claude (Desktop and Web)
 
-**Settings → Connectors → Add custom connector**, set the URL to `https://mcp.outstand.so/mcp`, then click **Connect**.
+Outstand is in the [Claude connector directory](https://claude.ai/directory/outstand): open it and click **Connect**. To add it by URL instead, go to **Settings → Connectors → Add custom connector**, set the URL to `https://mcp.outstand.so/mcp`, then click **Connect**.
 
 ### ChatGPT
 
-**Settings → Connectors → Create**, set the MCP server URL to `https://mcp.outstand.so/mcp`, then click **Connect**. Connectors or developer mode must be enabled for your account.
+Outstand is in the [ChatGPT Plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac40d7a438c8191b32cc7b1da54d105): open it and install the plugin, or open **Plugins** in ChatGPT and search for **Outstand**. To add it by URL instead, go to **Settings → Connectors → Create**, set the MCP server URL to `https://mcp.outstand.so/mcp`, then click **Connect**. Connectors or developer mode must be enabled for your account.
 
 ### Claude Code
 
